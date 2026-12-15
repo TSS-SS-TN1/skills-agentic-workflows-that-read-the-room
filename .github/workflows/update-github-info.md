@@ -12,7 +12,7 @@ safe-outputs:
     fallback-as-issue: false
 tools:
   edit:
-  web-fetch:
+  bash: [curl]
 network:
   allowed:
     - github.com
@@ -34,7 +34,12 @@ Use these sources:
 - GitHub Changelog: https://github.blog/changelog/
 - Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
 
-Use web-fetch to read the Awesome Copilot workflows page.
+Fetch each external source with the permitted shell command
+`curl --allow-url <host> <url>`:
+
+- `curl --allow-url github.blog https://github.blog/latest/`
+- `curl --allow-url github.blog https://github.blog/changelog/`
+- `curl --allow-url awesome-copilot.github.com https://awesome-copilot.github.com/workflows/`
 
 Update `site/content/github-info.md` with concise,
 practical updates for readers and include source context when content comes
