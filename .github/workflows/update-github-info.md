@@ -4,7 +4,7 @@ description: Draft website updates for Mona's GitHub Info site from official Git
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 9 * * *'
+    - cron: '0 9 * * *'
 safe-outputs:
   create-pull-request:
     title-prefix: "[mona] "
@@ -18,7 +18,7 @@ network:
     - github.com
     - github.blog
     - awesome-copilot.github.com
-model: gpt-5.1
+model: gpt-5.3
 engine:
    id: copilot
    copilot-sdk: true
