@@ -18,8 +18,9 @@ network:
     - github.com
     - github.blog
     - awesome-copilot.github.com
-model: gpt-5.3
+
 engine:
+   model: gpt-5.3
    id: copilot
    copilot-sdk: true
 ---
